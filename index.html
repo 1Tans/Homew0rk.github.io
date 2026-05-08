@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>จดงาน</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="https://www.healthtodaythailand.in.th/wp-content/uploads/2018/01/717_4105127_1.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Sarabun:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>จดงานคับอ้วน</h1>
+            <div class="Friend">
+                <p>ช่วยๆกันจดไอสัส</p>
+            </div>
+        </header>
+
+
+        <form id="homework-form">
+            <input type="hidden" id="edit-id">
+            <div class="input-group">
+                <input type="text" id="subject-input" placeholder="วิชา..." list="subject-list-options" required>
+                <datalist id="subject-list-options"></datalist>
+                <input type="text" id="task-input" placeholder="รายละเอียดงาน..." required>
+            </div>
+            <div class="form-group">
+                <label for="date-input">ส่งวันไหน</label>
+                <input type="date" id="date-input" required>
+            </div> <button type="submit" id="submit-btn" class="add-btn">บันทึก</button>
+            <button type="button" id="cancel-btn" class="cancel-btn" style="display:none;">ยกเลิก</button>
+        </form>
+        <div id="task-container">
+            <p style="text-align:center;">ไม่มีเน็ตครับ...</p>
+        </div>
+        <img src="C:\Users\eiamk\Downloads\HomeworkFinal\ตารางเรียน.png" alt="ตารางเรียน">
+
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+    <script src="scripts.js"></script>
+</body>
+
+</html>
